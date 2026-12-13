@@ -1,0 +1,719 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contoh Tampilan Website Sekolah + PPDB — PixelWebID</title>
+<meta name="description" content="Contoh tampilan website sekolah dengan halaman PPDB: jadwal gelombang, syarat, alur, biaya, kuota, form minat, galeri, dan kontak. Dibuat PixelWebID sebagai contoh paket Website Sekolah.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://pixelwebid.github.io/contoh-website-sekolah/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contoh Tampilan Website Sekolah + PPDB — PixelWebID">
+<meta property="og:description" content="Halaman PPDB, profil, jurusan, galeri, dan kontak dalam satu website sekolah. Ini halaman contoh buatan PixelWebID.">
+<meta property="og:url" content="https://pixelwebid.github.io/contoh-website-sekolah/">
+<meta property="og:image" content="https://pixelweb.id/wp-content/uploads/2026/11/OG_PixelWebID_Indonesia_2026-11-12.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 34'%3E%3Crect x='0' y='16' width='9' height='18' rx='4.5' fill='%237d9b9d'/%3E%3Crect x='13' y='8' width='9' height='26' rx='4.5' fill='%232b5bff'/%3E%3Crect x='26' y='0' width='9' height='34' rx='4.5' fill='%23e5b93f'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/Sora.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Manrope.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Sora';src:url('fonts/Sora.woff2') format('woff2');font-weight:100 800;font-display:swap}
+@font-face{font-family:'Manrope';src:url('fonts/Manrope.woff2') format('woff2');font-weight:200 800;font-display:swap}
+:root{
+  --ink:#0b2223; --ink-2:#132b29; --muted:#5b6b69; --muted-2:#7c8a88;
+  --teal:#0f3f44; --teal-deep:#0a2f31; --sage:#7d9b9d;
+  --gold:#e5b93f; --gold-dark:#d4a72f; --blue:#2b5bff;
+  --cream:#f7f4ef; --cream-2:#fbf9f4; --line:#e7e1d6; --white:#fff;
+  --r:18px; --r-sm:12px;
+  --shadow:0 20px 50px rgba(11,34,35,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink-2);background:var(--cream-2);line-height:1.6;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%}
+a{color:var(--teal);text-decoration:none}
+h1,h2,h3,h4{font-family:'Sora',system-ui,sans-serif;color:var(--ink);letter-spacing:-.03em;line-height:1.1;margin:0}
+p{margin:0}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(229,185,63,.18)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:800;font-size:15.5px;border-radius:11px;padding:14px 22px;border:1px solid transparent;cursor:pointer;font-family:inherit;transition:transform .15s ease,box-shadow .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-gold{background:var(--gold);color:#3a2c00;box-shadow:0 12px 26px rgba(229,185,63,.34)}
+.btn-gold:hover{background:#eec44f}
+.btn-ghost{background:transparent;color:var(--ink);border-color:rgba(11,34,35,.22)}
+.btn-ghost:hover{background:rgba(11,34,35,.05)}
+.btn-blue{background:var(--blue);color:#fff;box-shadow:0 12px 26px rgba(43,91,255,.26)}
+.btn-white{background:#fff;color:var(--ink);border-color:var(--line)}
+
+/* ---------- strip contoh ---------- */
+.strip{background:var(--ink);color:#e9e3d6;font-size:13.5px;letter-spacing:.01em}
+.strip .wrap{display:flex;align-items:center;gap:12px;padding:9px 0;flex-wrap:wrap}
+.strip b{color:var(--gold);font-weight:800;letter-spacing:.10em;text-transform:uppercase;font-size:12px;background:rgba(229,185,63,.14);border:1px solid rgba(229,185,63,.45);padding:3px 9px;border-radius:999px}
+.strip a{color:#fff;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- header ---------- */
+.site-head{position:sticky;top:0;z-index:50;background:rgba(251,249,244,.92);backdrop-filter:saturate(1.2) blur(10px);border-bottom:1px solid var(--line)}
+.site-head .wrap{display:flex;align-items:center;gap:18px;min-height:72px}
+.brand{display:flex;align-items:center;gap:11px;margin-right:auto}
+.brand .nm{font-family:'Sora',sans-serif;font-weight:700;font-size:16.5px;letter-spacing:-.02em;color:var(--ink);line-height:1.15}
+.brand .nm small{display:block;font-family:'Manrope',sans-serif;font-weight:700;font-size:11px;letter-spacing:.10em;text-transform:uppercase;color:var(--muted-2)}
+.chip-demo{font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#7a5c00;background:rgba(229,185,63,.18);border:1px solid rgba(229,185,63,.65);padding:4px 9px;border-radius:999px;white-space:nowrap}
+.nav{display:flex;align-items:center;gap:22px;font-size:14.5px;font-weight:700;color:#3f514f}
+.nav a:hover{color:var(--ink)}
+.head-cta{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:#3a2c00;border-radius:9px;padding:10px 16px;font-size:14px;font-weight:800}
+.burger{display:none;background:#fff;border:1px solid var(--line);border-radius:9px;width:42px;height:40px;align-items:center;justify-content:center;cursor:pointer}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink)}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:radial-gradient(900px 500px at 85% 0%,#124a4d 0%,rgba(18,74,77,0) 60%),linear-gradient(160deg,#0a2f31 0%,#0b3a3c 55%,#0e4446 100%);color:#eaf2f0;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.10) 1px,transparent 1px);background-size:26px 26px;mask-image:linear-gradient(120deg,#000 0%,transparent 62%);-webkit-mask-image:linear-gradient(120deg,#000 0%,transparent 62%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;padding:64px 0 72px;align-items:center}
+.hero .eyebrow{color:#f0d9a0}
+.hero h1{color:#fff;font-size:clamp(32px,4.2vw,54px);margin:16px 0 0;letter-spacing:-.035em}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero .lead{color:#c9dcda;font-size:18px;margin-top:18px;max-width:54ch}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hero-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);font-size:13.5px;color:#b9cfcd;font-weight:700}
+.hero-facts b{display:block;color:#fff;font-family:'Sora',sans-serif;font-size:19px;font-weight:700;letter-spacing:-.02em}
+/* kartu PPDB */
+.ppdb-card{background:#fff;color:var(--ink-2);border-radius:20px;padding:22px;box-shadow:0 30px 60px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.5)}
+.ppdb-card .top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.ppdb-card .top .t{font-family:'Sora',sans-serif;font-weight:700;font-size:15px;letter-spacing:-.02em}
+.pill-open{display:inline-flex;align-items:center;gap:7px;font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#0d6b48;background:#e7f6ee;border:1px solid #bfe6d2;padding:5px 10px;border-radius:999px}
+.pill-open i{width:7px;height:7px;border-radius:50%;background:#2fbf71}
+.count{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0 6px}
+.count div{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:10px 6px;text-align:center}
+.count b{display:block;font-family:'Sora',sans-serif;font-size:24px;color:var(--ink);letter-spacing:-.03em;line-height:1.1}
+.count span{font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2)}
+.kuota{margin-top:14px}
+.kuota .lbl{display:flex;justify-content:space-between;font-size:12px;font-weight:800;color:var(--muted);margin-bottom:6px}
+.bar{height:8px;border-radius:999px;background:#eee8dc;overflow:hidden}
+.bar i{display:block;height:100%;width:72%;background:linear-gradient(90deg,var(--gold),#f0cf72);border-radius:999px}
+.ppdb-card .btn{width:100%;margin-top:16px}
+.ppdb-card .note{font-size:11.5px;color:var(--muted-2);text-align:center;margin-top:9px}
+
+/* ---------- strip angka ---------- */
+.facts{background:var(--cream);border-bottom:1px solid var(--line)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:26px 0}
+.facts .it{display:flex;gap:12px;align-items:flex-start}
+.facts .ic{width:38px;height:38px;border-radius:11px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;flex:none}
+.facts b{display:block;font-family:'Sora',sans-serif;font-size:15px;letter-spacing:-.02em;color:var(--ink)}
+.facts span{font-size:12.5px;color:var(--muted)}
+
+/* ---------- section umum ---------- */
+section{padding:72px 0}
+.s-head{max-width:720px}
+.s-head h2{font-size:clamp(26px,3.2vw,38px);margin-top:12px}
+.s-head p{color:var(--muted);font-size:16.5px;margin-top:12px}
+.tagline{background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:11.5px;font-weight:800;letter-spacing:.10em;text-transform:uppercase;color:var(--muted)}
+
+/* gelombang */
+.waves{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.wave{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;position:relative;overflow:hidden}
+.wave.now{border-color:rgba(229,185,63,.8);box-shadow:0 18px 40px rgba(229,185,63,.16)}
+.wave .num{font-family:'Sora',sans-serif;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2)}
+.wave h3{font-size:20px;margin:8px 0 6px}
+.wave .date{font-size:14px;color:var(--muted);font-weight:700}
+.wave .st{position:absolute;top:16px;right:16px;font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:999px}
+.st.buka{background:#e7f6ee;color:#0d6b48;border:1px solid #bfe6d2}
+.st.segera{background:#fff5dc;color:#7a5c00;border:1px solid #f0d9a0}
+.st.tutup{background:#f1f1ef;color:#6b7674;border:1px solid #e2e2de}
+.wave ul{margin:12px 0 0;padding:0;list-style:none;font-size:13.5px;color:#4a5c5a}
+.wave li{display:flex;gap:8px;padding:4px 0}
+.wave li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--sage);margin-top:8px;flex:none}
+
+/* syarat + alur */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.panel h3{font-size:18px}
+.check{margin:14px 0 0;padding:0;list-style:none;font-size:14.5px}
+.check li{display:flex;gap:10px;padding:7px 0;border-bottom:1px dashed #efe9dd;color:#3f514f}
+.check li:last-child{border-bottom:0}
+.check li svg{flex:none;margin-top:3px}
+.steps{margin:16px 0 0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding:0 0 18px 44px;font-size:14.5px;color:#3f514f}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--ink);color:var(--gold);font-family:'Sora',sans-serif;font-weight:700;font-size:13px;display:grid;place-items:center}
+.steps li::after{content:"";position:absolute;left:14px;top:30px;bottom:2px;width:2px;background:#ece6da}
+.steps li:last-child::after{display:none}
+.steps b{display:block;color:var(--ink);font-size:15px}
+
+/* biaya */
+.fees{background:var(--ink);color:#dfe9e7;border-radius:var(--r);padding:26px;margin-top:18px}
+.fees h3{color:#fff;font-size:18px}
+.fees .tbl{margin-top:14px;display:grid;grid-template-columns:1fr auto;gap:0}
+.fees .row{display:contents}
+.fees .row span{padding:11px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:14px}
+.fees .row span:last-child{text-align:right;font-family:'Sora',sans-serif;font-weight:700;color:#fff}
+.fees .cap{font-size:11.5px;color:#9db4b2;margin-top:12px}
+
+/* form */
+.form-sec{background:var(--cream)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:var(--shadow)}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:12.5px;font-weight:800;letter-spacing:.04em;color:var(--teal);margin-bottom:6px}
+.field input,.field select{width:100%;font-family:inherit;font-size:15px;color:var(--ink);background:#fdfcf9;border:1px solid #ded7ca;border-radius:10px;padding:12px 13px;transition:border-color .15s,box-shadow .15s}
+.field input:focus,.field select:focus{outline:0;border-color:var(--teal);box-shadow:0 0 0 3px rgba(15,63,68,.12)}
+.field .hint{font-size:11.5px;color:var(--muted-2);margin-top:5px}
+.agree{display:flex;gap:10px;font-size:12.5px;color:var(--muted);margin:4px 0 16px}
+.agree input{margin-top:3px;width:16px;height:16px;accent-color:var(--teal)}
+.err{color:#b42318;font-size:12.5px;margin-top:6px;display:none}
+.form-card .btn{width:100%}
+.form-card .small{font-size:11.5px;color:var(--muted-2);text-align:center;margin-top:10px}
+.done{display:none;background:#f2faf5;border:1px solid #bfe6d2;border-radius:14px;padding:20px;text-align:left}
+.done.show{display:block}
+.done h4{font-size:17px;margin-bottom:6px;color:#0d6b48}
+.done p{font-size:13.5px;color:#37604f}
+.done .btn{margin-top:14px}
+
+/* jurusan */
+.jurus{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.jur{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px;transition:transform .18s ease,box-shadow .18s ease}
+.jur:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.jur .ic{width:46px;height:46px;border-radius:13px;background:var(--cream);border:1px solid var(--line);display:grid;place-items:center;margin-bottom:14px}
+.jur h3{font-size:18px}
+.jur p{font-size:14px;color:var(--muted);margin-top:8px}
+.jur .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
+.jur .tags span{font-size:11px;font-weight:800;color:var(--teal);background:#eef4f4;border:1px solid #d9e6e6;border-radius:999px;padding:4px 9px}
+
+/* galeri */
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+.tile{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3;background:var(--cream)}
+.tile .art{position:absolute;inset:0}
+.tile figcaption{position:absolute;left:10px;bottom:10px;background:rgba(11,34,35,.82);color:#fff;font-size:11.5px;font-weight:800;padding:5px 10px;border-radius:999px;backdrop-filter:blur(4px)}
+.tile figcaption em{font-style:normal;color:#c9dcd9;font-weight:600}
+
+/* berita */
+.news{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.card-news{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.card-news .top{height:110px;background:linear-gradient(135deg,#0b3a3c,#124a4d);position:relative}
+.card-news .top span{position:absolute;left:14px;bottom:12px;font-size:10.5px;font-weight:800;letter-spacing:.10em;text-transform:uppercase;color:#f0d9a0}
+.card-news .bod{padding:18px}
+.card-news h3{font-size:16px;line-height:1.3}
+.card-news time{font-size:12px;color:var(--muted-2);font-weight:700}
+.card-news p{font-size:13.5px;color:var(--muted);margin-top:8px}
+
+/* faq */
+.faq{max-width:840px;margin-top:30px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:800;font-size:15.5px;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:'Sora',sans-serif;color:var(--teal);font-size:20px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{font-size:14.5px;color:var(--muted);margin-top:10px}
+
+/* kontak */
+.kontak{background:var(--ink);color:#dfe9e7}
+.kontak h2{color:#fff}
+.kontak .s-head p{color:#a9c1bf}
+.k-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:34px;align-items:start}
+.k-list{display:grid;gap:16px}
+.k-item{display:flex;gap:13px;align-items:flex-start}
+.k-item .ic{width:38px;height:38px;border-radius:11px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);display:grid;place-items:center;flex:none}
+.k-item b{display:block;color:#fff;font-size:14px}
+.k-item span{font-size:13.5px;color:#a9c1bf}
+.map{background:linear-gradient(135deg,#124a4d,#0b3a3c);border:1px solid rgba(255,255,255,.14);border-radius:var(--r);height:250px;position:relative;overflow:hidden}
+.map::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:34px 34px}
+.map .pin{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center}
+.map .pin i{display:block;width:14px;height:14px;border-radius:50%;background:var(--gold);margin:0 auto 8px;box-shadow:0 0 0 8px rgba(229,185,63,.22)}
+.map .pin b{font-size:12.5px;color:#fff;font-weight:800}
+
+/* footer */
+footer{background:#081c1d;color:#93aaa8;font-size:13px;padding:34px 0 26px}
+footer .cols{display:flex;gap:26px;justify-content:space-between;flex-wrap:wrap}
+footer b{color:#fff;font-family:'Sora',sans-serif;font-weight:700;font-size:14px}
+footer a{color:#dfe9e7;text-decoration:underline;text-underline-offset:3px}
+.demo-note{margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);font-size:12.5px;color:#8ba3a1;display:flex;gap:10px;align-items:flex-start}
+.demo-note b{font-size:12.5px;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;font-weight:800;white-space:nowrap}
+
+/* floating wa */
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;display:inline-flex;align-items:center;gap:9px;background:#25d366;color:#08301a;font-weight:800;font-size:14px;border-radius:999px;padding:12px 18px;box-shadow:0 16px 34px rgba(0,0,0,.22)}
+.fab svg{width:20px;height:20px}
+
+/* reveal dimatikan: konten harus tetap tampil walau JS/jaringan gagal */
+.rv{opacity:1;transform:none}
+
+@media (max-width:900px){
+  .nav,.head-cta{display:none}
+  .burger{display:inline-flex}
+  .site-head.open .nav{display:flex;position:absolute;top:72px;left:0;right:0;background:var(--cream-2);border-bottom:1px solid var(--line);padding:16px 20px;flex-direction:column;align-items:flex-start;gap:14px}
+}
+@media (max-width:960px){
+  .hero .wrap{grid-template-columns:1fr;gap:34px;padding:44px 0 54px}
+  .facts .wrap{grid-template-columns:1fr 1fr}
+  .two,.form-grid,.k-grid{grid-template-columns:1fr}
+  .jurus,.gal,.news{grid-template-columns:1fr 1fr}
+  .waves{grid-template-columns:1fr}
+}
+@media (max-width:720px){
+  .chip-demo{display:none}
+  .brand .nm{font-size:14.5px}
+  .brand .nm small{font-size:9.5px;letter-spacing:.08em}
+  .site-head .wrap{min-height:64px;gap:10px}
+  .brand svg{width:26px;height:23px}
+  .site-head.open .nav{top:64px}
+  footer{padding-bottom:82px}
+  section{padding:52px 0}
+  .jurus,.gal,.news{grid-template-columns:1fr}
+  .facts .wrap{grid-template-columns:1fr;gap:14px}
+  .fab{right:12px;bottom:12px;padding:11px 15px;font-size:13px}
+  .strip .wrap{font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="strip">
+  <div class="wrap">
+    <b>Contoh tampilan</b>
+    <span>Halaman ini contoh buatan PixelWebID. Nama sekolah, foto, dan seluruh data di dalamnya fiktif.</span>
+    <a href="https://pixelweb.id/website-sekolah/?utm_source=contoh-website-sekolah&utm_medium=demo&utm_campaign=website-sekolah" target="_blank" rel="noopener">Lihat paket Website Sekolah →</a>
+  </div>
+</div>
+
+<header class="site-head" id="siteHead">
+  <div class="wrap">
+    <a class="brand" href="#atas">
+      <svg width="30" height="27" viewBox="0 0 38 34" aria-hidden="true"><rect x="0" y="16" width="9" height="18" rx="4.5" fill="#7d9b9d"/><rect x="13" y="8" width="9" height="26" rx="4.5" fill="#2b5bff"/><rect x="26" y="0" width="9" height="34" rx="4.5" fill="#e5b93f"/></svg>
+      <span class="nm">SMK Cipta Karya Nusantara<small>Surakarta · contoh tampilan</small></span>
+      <span class="chip-demo">Contoh tampilan</span>
+    </a>
+    <nav class="nav" aria-label="Navigasi utama">
+      <a href="#profil">Profil</a>
+      <a href="#jurusan">Jurusan</a>
+      <a href="#ppdb">PPDB</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#berita">Berita</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <a class="head-cta" href="#daftar">Daftar PPDB</a>
+    <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<main id="atas">
+
+<!-- HERO -->
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow" style="font-size:13px"><span class="dot"></span>PPDB 2027/2028 · Gelombang 1 dibuka</div>
+      <h1>Satu halaman resmi untuk semua pertanyaan <em>orang tua</em>.</h1>
+      <p class="lead">Jadwal, syarat, alur, biaya, dan sisa kuota ada di halaman ini. Panitia tidak perlu lagi menjawab pertanyaan yang sama satu per satu lewat WhatsApp.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#daftar">Daftar PPDB sekarang</a>
+        <a class="btn btn-ghost" href="#ppdb" style="color:#eaf2f0;border-color:rgba(255,255,255,.28)">Lihat jadwal &amp; syarat</a>
+      </div>
+      <div class="hero-facts">
+        <div><b>3</b>kompetensi keahlian</div>
+        <div><b>6</b>laboratorium praktik</div>
+        <div><b>2014</b>berdiri sejak</div>
+      </div>
+    </div>
+
+    <aside class="ppdb-card" aria-label="Ringkasan PPDB">
+      <div class="top">
+        <span class="t">PPDB 2027/2028</span>
+        <span class="pill-open"><i></i>Gelombang 1</span>
+      </div>
+      <div class="count" aria-label="Sisa waktu gelombang 1">
+        <div><b id="cd-h">—</b><span>Hari</span></div>
+        <div><b id="cd-j">—</b><span>Jam</span></div>
+        <div><b id="cd-m">—</b><span>Menit</span></div>
+      </div>
+      <div class="kuota">
+        <div class="lbl"><span>Kuota gelombang 1</span><span>86 / 120 kursi</span></div>
+        <div class="bar"><i></i></div>
+      </div>
+      <a class="btn btn-blue" href="#daftar">Isi form minat PPDB</a>
+      <p class="note">Data contoh — di situs sekolah asli, form masuk ke admin sekolah + WhatsApp panitia.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- FACTS -->
+<div class="facts">
+  <div class="wrap">
+    <div class="it"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0f3f44" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h10"/></svg></span><div><b>Profil &amp; program</b><span>Visi misi, guru, ekstrakurikuler</span></div></div>
+    <div class="it"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0f3f44" stroke-width="2"><path d="M8 3v4M16 3v4M4 9h16M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/></svg></span><div><b>Halaman PPDB</b><span>Jadwal, syarat, alur, biaya, kuota</span></div></div>
+    <div class="it"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0f3f44" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m21 15-5-5L5 20"/></svg></span><div><b>Galeri kegiatan</b><span>Kegiatan, fasilitas, prestasi</span></div></div>
+    <div class="it"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0f3f44" stroke-width="2"><path d="M12 21s7-4.5 7-11a7 7 0 1 0-14 0c0 6.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><b>Kontak &amp; peta</b><span>Alamat, jam layanan, WhatsApp</span></div></div>
+  </div>
+</div>
+
+<!-- PROFIL -->
+<section id="profil">
+  <div class="wrap">
+    <div class="s-head">
+      <span class="tagline">Tentang sekolah</span>
+      <h2>Sekolah kejuruan yang menyiapkan murid bekerja dan melanjutkan.</h2>
+      <p>Contoh isi halaman profil: sambutan kepala sekolah, visi misi, data guru, program unggulan, dan ekstrakurikuler. Semua teks di halaman ini hanya contoh tata letak.</p>
+    </div>
+    <div class="two">
+      <div class="panel rv">
+        <h3>Visi</h3>
+        <p style="color:var(--muted);font-size:14.5px;margin-top:8px">Menjadi sekolah kejuruan yang menghasilkan lulusan siap kerja, siap wirausaha, dan berkarakter — teks contoh.</p>
+        <h3 style="margin-top:20px">Misi</h3>
+        <ul class="check" style="margin-top:10px">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0d6b48" stroke-width="2.5"><path d="m4 12 5 5L20 6"/></svg>Pembelajaran berbasis proyek nyata bersama industri</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0d6b48" stroke-width="2.5"><path d="m4 12 5 5L20 6"/></svg>Guru produktif bersertifikat dan praktisi tamu</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0d6b48" stroke-width="2.5"><path d="m4 12 5 5L20 6"/></svg>Kelas industri dan bursa kerja khusus</li>
+        </ul>
+      </div>
+      <div class="panel rv">
+        <h3>Program unggulan</h3>
+        <ul class="check" style="margin-top:12px">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0d6b48" stroke-width="2.5"><path d="m4 12 5 5L20 6"/></svg><span><b>Kelas industri</b> — praktik di mitra usaha sejak kelas XI</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0d6b48" stroke-width="2.5"><path d="m4 12 5 5L20 6"/></svg><span><b>Sertifikasi kompetensi</b> — uji kompetensi sebelum lulus</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0d6b48" stroke-width="2.5"><path d="m4 12 5 5L20 6"/></svg><span><b>Bimbingan karier</b> — pendampingan kerja dan lanjut studi</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0d6b48" stroke-width="2.5"><path d="m4 12 5 5L20 6"/></svg><span><b>Ekstrakurikuler</b> — olahraga, seni, robotik, jurnalistik</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PPDB -->
+<section id="ppdb" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="s-head">
+      <span class="tagline">Penerimaan murid baru</span>
+      <h2>Jadwal, syarat, alur, dan biaya PPDB dalam satu halaman.</h2>
+      <p>Tiga gelombang, satu tabel yang bisa dibagikan ke grup WhatsApp orang tua. Status gelombang diperbarui langsung oleh admin sekolah.</p>
+    </div>
+
+    <div class="waves">
+      <article class="wave now">
+        <span class="st buka">Dibuka</span>
+        <div class="num">Gelombang 1</div>
+        <h3>1 Nov — 31 Des 2026</h3>
+        <div class="date">Potongan biaya pendaftaran</div>
+        <ul><li>Kuota 120 kursi</li><li>Hasil seleksi 5 Jan 2027</li><li>Daftar ulang 6—12 Jan 2027</li></ul>
+      </article>
+      <article class="wave">
+        <span class="st segera">Segera</span>
+        <div class="num">Gelombang 2</div>
+        <h3>1 — 28 Feb 2027</h3>
+        <div class="date">Biaya pendaftaran normal</div>
+        <ul><li>Kuota 80 kursi</li><li>Hasil seleksi 5 Mar 2027</li><li>Daftar ulang 6—11 Mar 2027</li></ul>
+      </article>
+      <article class="wave">
+        <span class="st tutup">Menunggu</span>
+        <div class="num">Gelombang 3</div>
+        <h3>1 — 30 Apr 2027</h3>
+        <div class="date">Sesuai sisa kuota</div>
+        <ul><li>Kuota mengikuti sisa kursi</li><li>Tes seleksi terjadwal</li><li>Daftar ulang 5—10 Mei 2027</li></ul>
+      </article>
+    </div>
+
+    <div class="two">
+      <div class="panel">
+        <h3>Syarat pendaftaran</h3>
+        <ul class="check">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0d6b48" stroke-width="2.5"><path d="m4 12 5 5L20 6"/></svg>Fotokopi ijazah / SKL SMP/MTs</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0d6b48" stroke-width="2.5"><path d="m4 12 5 5L20 6"/></svg>Fotokopi rapor semester 1—5</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0d6b48" stroke-width="2.5"><path d="m4 12 5 5L20 6"/></svg>Fotokopi kartu keluarga dan akta kelahiran</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0d6b48" stroke-width="2.5"><path d="m4 12 5 5L20 6"/></svg>Pas foto 3×4 latar merah (3 lembar)</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0d6b48" stroke-width="2.5"><path d="m4 12 5 5L20 6"/></svg>Surat keterangan sehat (boleh menyusul)</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Alur pendaftaran</h3>
+        <ol class="steps">
+          <li><b>Isi form minat</b>Data calon murid dan nomor WhatsApp orang tua.</li>
+          <li><b>Kirim berkas</b>Unggah atau serahkan berkas ke panitia PPDB.</li>
+          <li><b>Ikuti seleksi</b>Tes akademik dan wawancara sesuai jadwal.</li>
+          <li><b>Daftar ulang</b>Konfirmasi kursi dan administrasi.</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="fees">
+      <h3>Biaya pendidikan</h3>
+      <div class="tbl">
+        <div class="row"><span>Formulir pendaftaran</span><span>Rp 150.000</span></div>
+        <div class="row"><span>Uang pangkal (sekali)</span><span>Rp 2.750.000</span></div>
+        <div class="row"><span>SPP per bulan</span><span>Rp 350.000</span></div>
+        <div class="row"><span>Seragam dan perlengkapan</span><span>Rp 1.200.000</span></div>
+      </div>
+      <p class="cap">Angka di atas hanya contoh tampilan. Biaya resmi diisi sekolah masing-masing.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section id="daftar" class="form-sec">
+  <div class="wrap form-grid">
+    <div>
+      <span class="tagline">Form minat PPDB</span>
+      <h2 style="font-size:clamp(26px,3.1vw,36px);margin-top:12px">Tiga kolom, lalu panitia menghubungi orang tua.</h2>
+      <p style="color:var(--muted);font-size:16px;margin-top:12px">Di situs sekolah asli, isian ini masuk ke admin sekolah (daftar calon murid) dan mengirim notifikasi WhatsApp ke panitia PPDB — bukan sistem pendaftaran resmi pemerintah.</p>
+      <ul class="check" style="margin-top:18px">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0d6b48" stroke-width="2.5"><path d="m4 12 5 5L20 6"/></svg>Data tersimpan rapi, bisa diekspor ke Excel</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0d6b48" stroke-width="2.5"><path d="m4 12 5 5L20 6"/></svg>Notifikasi masuk ke WhatsApp panitia</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0d6b48" stroke-width="2.5"><path d="m4 12 5 5L20 6"/></svg>Anti-spam: honeypot dan batas kiriman per jam</li>
+      </ul>
+    </div>
+
+    <div class="form-card">
+      <form id="formPpdb" novalidate>
+        <div class="field">
+          <label for="nm">Nama lengkap calon murid</label>
+          <input id="nm" name="nama" type="text" placeholder="Contoh: Nadia Putri Ramadhani" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="asal">Asal sekolah</label>
+          <input id="asal" name="asal" type="text" placeholder="Contoh: SMP Negeri 5 Surakarta" required>
+        </div>
+        <div class="field">
+          <label for="jur">Pilihan kompetensi keahlian</label>
+          <select id="jur" name="jurusan" required>
+            <option value="">Pilih jurusan</option>
+            <option>Teknik Komputer dan Jaringan</option>
+            <option>Akuntansi dan Keuangan Lembaga</option>
+            <option>Desain Komunikasi Visual</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="wa">Nomor WhatsApp orang tua</label>
+          <input id="wa" name="wa" type="tel" inputmode="numeric" placeholder="08xxxxxxxxxx" autocomplete="tel" required>
+          <div class="hint">Dipakai panitia untuk mengirim jadwal seleksi.</div>
+        </div>
+        <label class="agree"><input type="checkbox" id="setuju" name="setuju" required><span>Saya setuju data ini dipakai panitia PPDB untuk menghubungi saya.</span></label>
+        <div class="err" id="err">Lengkapi kolom wajib dulu, ya.</div>
+        <button class="btn btn-gold" type="submit">Kirim form minat</button>
+        <p class="small">Ini halaman contoh — tidak ada data yang dikirim ke mana pun.</p>
+      </form>
+      <div class="done" id="done" role="status" aria-live="polite">
+        <h4>Form berhasil diproses</h4>
+        <p id="doneTxt">Terima kasih. Di situs sekolah asli, data ini langsung masuk ke admin sekolah dan panitia menerima notifikasi WhatsApp.</p>
+        <a class="btn btn-blue" id="waDemo" href="https://wa.me/6285148367541?text=Halo%20PixelWebID%2C%20saya%20mau%20website%20sekolah%20seperti%20contoh%20ini%20%28kode%20S1312CD%29" target="_blank" rel="noopener">Minta versi untuk sekolah kami</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JURUSAN -->
+<section id="jurusan">
+  <div class="wrap">
+    <div class="s-head">
+      <span class="tagline">Kompetensi keahlian</span>
+      <h2>Tiga jurusan, masing-masing punya halaman sendiri.</h2>
+      <p>Contoh halaman jurusan berisi kurikulum ringkas, fasilitas praktik, prospek kerja, dan galeri kegiatan.</p>
+    </div>
+    <div class="jurus">
+      <article class="jur rv">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0f3f44" stroke-width="1.8"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div>
+        <h3>Teknik Komputer dan Jaringan</h3>
+        <p>Instalasi jaringan, konfigurasi server, dan keamanan dasar — dengan lab 20 unit komputer.</p>
+        <div class="tags"><span>Jaringan</span><span>Server</span><span>Mikrotik</span></div>
+      </article>
+      <article class="jur rv">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0f3f44" stroke-width="1.8"><path d="M4 19V5m0 14h16"/><path d="M7 15v-4M12 15V8M17 15v-6"/></svg></div>
+        <h3>Akuntansi dan Keuangan Lembaga</h3>
+        <p>Pembukuan, perpajakan dasar, dan praktik kasir dengan aplikasi akuntansi.</p>
+        <div class="tags"><span>Akuntansi</span><span>Pajak</span><span>Kasir</span></div>
+      </article>
+      <article class="jur rv">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0f3f44" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 4v16M4 12h16"/></svg></div>
+        <h3>Desain Komunikasi Visual</h3>
+        <p>Desain grafis, fotografi, dan video pendek untuk kebutuhan promosi usaha.</p>
+        <div class="tags"><span>Desain</span><span>Foto</span><span>Video</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- GALERI -->
+<section id="galeri" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="s-head">
+      <span class="tagline">Galeri</span>
+      <h2>Kegiatan dan fasilitas, foto diganti foto asli sekolah.</h2>
+      <p>Kotak di bawah adalah tempat foto. Pada website sekolah asli, bagian ini diisi foto kegiatan, laboratorium, dan prestasi terbaru.</p>
+    </div>
+    <div class="gal">
+      <figure class="tile rv" style="margin:0">
+        <div class="art" style="background:linear-gradient(135deg,#0b3a3c,#17595c)"></div>
+        <div class="art" style="background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1px);background-size:16px 16px;opacity:.5"></div>
+        <figcaption>Laboratorium komputer <em>· contoh</em></figcaption>
+      </figure>
+      <figure class="tile rv" style="margin:0">
+        <div class="art" style="background:linear-gradient(135deg,#7d9b9d,#a9c0bf)"></div>
+        <figcaption>Praktik di kelas <em>· contoh</em></figcaption>
+      </figure>
+      <figure class="tile rv" style="margin:0">
+        <div class="art" style="background:linear-gradient(135deg,#e5b93f,#f3d488)"></div>
+        <figcaption>Kegiatan ekstrakurikuler <em>· contoh</em></figcaption>
+      </figure>
+      <figure class="tile rv" style="margin:0">
+        <div class="art" style="background:linear-gradient(135deg,#124a4d,#2c7a7b)"></div>
+        <figcaption>Upacara dan pembinaan <em>· contoh</em></figcaption>
+      </figure>
+      <figure class="tile rv" style="margin:0">
+        <div class="art" style="background:linear-gradient(135deg,#0b2223,#3a5f5e)"></div>
+        <figcaption>Bursa kerja khusus <em>· contoh</em></figcaption>
+      </figure>
+      <figure class="tile rv" style="margin:0">
+        <div class="art" style="background:linear-gradient(135deg,#d4a72f,#7d9b9d)"></div>
+        <figcaption>Gedung sekolah <em>· contoh</em></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- BERITA -->
+<section id="berita">
+  <div class="wrap">
+    <div class="s-head">
+      <span class="tagline">Berita &amp; pengumuman</span>
+      <h2>Pengumuman PPDB selalu di halaman depan.</h2>
+      <p>Orang tua tidak perlu menebak: perubahan jadwal dan pengumuman penting muncul di sini.</p>
+    </div>
+    <div class="news">
+      <article class="card-news rv">
+        <div class="top"><span>PPDB</span></div>
+        <div class="bod">
+          <time datetime="2026-12-13">13 Desember 2026</time>
+          <h3>Gelombang 1 diperpanjang sampai 31 Desember</h3>
+          <p>Kuota tersisa 34 kursi untuk tiga kompetensi keahlian.</p>
+        </div>
+      </article>
+      <article class="card-news rv">
+        <div class="top" style="background:linear-gradient(135deg,#124a4d,#2c7a7b)"><span>Prestasi</span></div>
+        <div class="bod">
+          <time datetime="2026-12-10">10 Desember 2026</time>
+          <h3>Juara 2 lomba jaringan tingkat kota</h3>
+          <p>Tim kelas XII TKJ mewakili sekolah di kompetisi antar-SMK.</p>
+        </div>
+      </article>
+      <article class="card-news rv">
+        <div class="top" style="background:linear-gradient(135deg,#7d9b9d,#a9c0bf)"><span>Sekolah</span></div>
+        <div class="bod">
+          <time datetime="2026-12-05">5 Desember 2026</time>
+          <h3>Kunjungan industri ke mitra usaha di Solo</h3>
+          <p>Murid kelas XI melihat proses kerja langsung di lapangan.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="background:#fff;border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="s-head">
+      <span class="tagline">Pertanyaan yang sering ditanya</span>
+      <h2>Jawaban singkat untuk panitia dan orang tua.</h2>
+    </div>
+    <div class="faq">
+      <details open><summary>Apakah form di halaman ini pendaftaran resmi?</summary><p>Tidak. Form ini menangkap minat calon murid lalu diteruskan ke panitia PPDB sekolah. Pendaftaran resmi tetap mengikuti prosedur sekolah dan dinas pendidikan.</p></details>
+      <details><summary>Apakah website ini bisa menampilkan sisa kuota?</summary><p>Bisa. Angka kuota diisi manual oleh admin sekolah lewat halaman pengaturan, jadi selalu sesuai keputusan panitia.</p></details>
+      <details><summary>Bagaimana kalau sekolah belum punya foto kegiatan?</summary><p>Foto bisa menyusul. Halaman tetap bisa tayang dengan teks dan gambar tempat sementara, lalu foto diganti kapan saja.</p></details>
+      <details><summary>Apakah domain .sch.id wajib?</summary><p>Untuk sekolah formal, domain .sch.id memberi tanda resmi dan butuh surat dari sekolah. Prosesnya diurus bersama PANDI dan biasanya 1—3 hari kerja.</p></details>
+      <details><summary>Apakah ini termasuk sistem PPDB daring pemerintah?</summary><p>Tidak. Ini website profil sekolah dengan halaman PPDB berisi informasi dan form minat, bukan sistem penerimaan murid daring dengan data resmi pemerintah.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAK -->
+<section id="kontak" class="kontak">
+  <div class="wrap">
+    <div class="s-head">
+      <span class="tagline" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.16);color:#dfe9e7">Kontak</span>
+      <h2>Alamat, jam layanan, dan nomor resmi sekolah.</h2>
+      <p>Contoh isi halaman kontak. Nomor dan alamat di bawah fiktif.</p>
+    </div>
+    <div class="k-grid">
+      <div class="k-list">
+        <div class="k-item"><span class="ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#e5b93f" stroke-width="1.9"><path d="M12 21s7-4.5 7-11a7 7 0 1 0-14 0c0 6.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><b>Alamat</b><span>Jl. Ki Hajar Dewantara No. 12, Surakarta, Jawa Tengah (contoh)</span></div></div>
+        <div class="k-item"><span class="ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#e5b93f" stroke-width="1.9"><path d="M4 5h4l2 5-2 1a12 12 0 0 0 5 5l1-2 5 2v4a1 1 0 0 1-1 1A17 17 0 0 1 3 6a1 1 0 0 1 1-1z"/></svg></span><div><b>Telepon / WhatsApp panitia</b><span>08xx-xxxx-xxxx (contoh)</span></div></div>
+        <div class="k-item"><span class="ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#e5b93f" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><b>Jam layanan</b><span>Senin—Jumat 07.00—15.00 · Sabtu 08.00—12.00</span></div></div>
+        <div class="k-item"><span class="ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#e5b93f" stroke-width="1.9"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><div><b>Email</b><span>info@sekolah-contoh.sch.id (contoh)</span></div></div>
+        <a class="btn btn-gold" style="align-self:flex-start;margin-top:6px" href="#daftar">Isi form minat PPDB</a>
+      </div>
+      <div class="map" role="img" aria-label="Peta lokasi sekolah (contoh)">
+        <div class="pin"><i></i><b>Lokasi sekolah (contoh)</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div style="max-width:320px">
+        <b>SMK Cipta Karya Nusantara</b>
+        <p style="margin-top:8px">Halaman contoh website sekolah dengan fitur PPDB: jadwal gelombang, syarat, alur, biaya, kuota, form minat, galeri, berita, dan kontak.</p>
+      </div>
+      <div>
+        <b>Halaman</b>
+        <p style="margin-top:8px;line-height:2"><a href="#profil">Profil</a><br><a href="#ppdb">PPDB</a><br><a href="#jurusan">Jurusan</a><br><a href="#galeri">Galeri</a></p>
+      </div>
+      <div>
+        <b>Paket Website Sekolah</b>
+        <p style="margin-top:8px;line-height:2"><a href="https://pixelweb.id/website-sekolah/" target="_blank" rel="noopener">Rincian paket &amp; harga</a><br><a href="https://wa.me/6285148367541?text=Halo%20PixelWebID%2C%20saya%20mau%20website%20sekolah%20seperti%20contoh%20ini%20%28kode%20S1312CD%29" target="_blank" rel="noopener">Chat WhatsApp</a></p>
+      </div>
+    </div>
+    <div class="demo-note">
+      <b>Contoh tampilan</b>
+      <span>Halaman ini dibuat PixelWebID sebagai contoh paket Website Sekolah. Nama sekolah, alamat, nomor, foto, dan seluruh data di dalamnya fiktif — dipakai hanya untuk memperlihatkan susunan halaman dan fitur PPDB.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/6285148367541?text=Halo%20PixelWebID%2C%20saya%20lihat%20contoh%20website%20sekolah%20%28kode%20S1312CD%29" target="_blank" rel="noopener" aria-label="Chat WhatsApp PixelWebID">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm5.8 14.06c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.03.24-3.47-.72-2.94-1.16-4.79-4.2-4.93-4.4-.14-.2-1.17-1.56-1.17-2.97 0-1.41.74-2.11 1-2.4.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.58.81 1.98.88 2.12.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.12.58.17.29.75 1.24 1.61 2.01 1.11.99 2.05 1.3 2.34 1.44.29.14.46.12.63-.07.17-.19.73-.85.93-1.14.19-.29.39-.24.65-.14.26.1 1.66.78 1.95.92.29.14.48.21.55.33.07.12.07.7-.17 1.38Z"/></svg>
+  Chat PixelWebID
+</a>
+
+<script>
+(function(){
+  // menu HP
+  var head=document.getElementById('siteHead'), burger=document.getElementById('burger');
+  burger.addEventListener('click',function(){
+    var open=head.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'Tutup menu':'Buka menu');
+  });
+  document.querySelectorAll('.nav a').forEach(function(a){
+    a.addEventListener('click',function(){head.classList.remove('open');burger.setAttribute('aria-expanded','false');});
+  });
+
+  // hitung mundur gelombang 1 (31 Des 2026 23:59 WIB)
+  var akhir=new Date('2026-12-31T23:59:59+07:00').getTime();
+  var h=document.getElementById('cd-h'),j=document.getElementById('cd-j'),m=document.getElementById('cd-m');
+  function tick(){
+    var d=akhir-Date.now();
+    if(isNaN(d)){return;}
+    if(d<0){h.textContent='0';j.textContent='0';m.textContent='0';return;}
+    h.textContent=Math.floor(d/86400000);
+    j.textContent=String(Math.floor(d%86400000/3600000)).padStart(2,'0');
+    m.textContent=String(Math.floor(d%3600000/60000)).padStart(2,'0');
+  }
+  tick();setInterval(tick,30000);
+
+  // form contoh
+  var form=document.getElementById('formPpdb'), done=document.getElementById('done'),
+      err=document.getElementById('err'), doneTxt=document.getElementById('doneTxt');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var nm=form.nama.value.trim(), asal=form.asal.value.trim(), jur=form.jurusan.value, wa=form.wa.value.trim();
+    if(!nm||!asal||!jur||!/^0[0-9]{8,13}$/.test(wa.replace(/[^0-9]/g,''))||!form.setuju.checked){
+      err.style.display='block';return;
+    }
+    err.style.display='none';
+    doneTxt.textContent='Terima kasih, '+nm.split(' ')[0]+'. Ini halaman contoh, jadi data tidak dikirim ke mana pun. Di situs sekolah asli: data masuk ke admin sekolah (bisa diekspor ke Excel) dan panitia PPDB menerima notifikasi WhatsApp saat ada pendaftar baru.';
+    form.style.display='none'; done.classList.add('show');
+    done.scrollIntoView({block:'center',behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
