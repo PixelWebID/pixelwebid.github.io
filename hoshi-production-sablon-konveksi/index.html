@@ -1,124 +1,826 @@
-<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>Beranda — HOSHI Production Sablon &amp; Konveksi | Contoh tampilan oleh PixelWebID</title>
-<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#030712">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet"><style>
-:root{--b:#111827;--bd:#030712;--bg:#F8FAFC;--a:#0E0EE1;--ink:#0F172A;--mut:#475569;--line:#E2E8F0;--sf:#FFFFFF;
---wa:#25D366;--wad:#128C4A;--fj:'Barlow',Georgia,serif;--fi:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
---bayang:0 1px 2px rgba(15,23,42,.06),0 8px 24px -8px rgba(15,23,42,.14)}
-*{box-sizing:border-box}html,body{margin:0}html{scroll-behavior:smooth}
-body{font-family:var(--fi);color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
-.w{max-width:1180px;margin:0 auto;padding:0 20px}
-.lencana{background:var(--bd);color:rgba(255,255,255,.82);font-size:12px;font-weight:600;text-align:center;padding:7px 12px}
-header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.6) blur(10px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:70px}
-.merek{display:flex;align-items:center;gap:10px;font-family:var(--fj);font-weight:800;font-size:18px;color:var(--ink);letter-spacing:-.01em;min-width:0;flex:0 1 auto}
-.merek i{flex:none;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;font-style:normal;font-size:15px;color:#fff;
-background:var(--b)}
-.menu{display:none;gap:22px;font-size:14.5px;font-weight:600;color:var(--mut);flex-shrink:0;white-space:nowrap}.menu a{white-space:nowrap}.menu a:hover,.menu a.on{color:var(--b)}
-.nav .btn{white-space:nowrap;flex-shrink:0}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 22px;border-radius:12px;font-weight:700;font-size:15px;
-border:1.5px solid var(--b);transition:transform .15s,box-shadow .15s}.btn:hover{transform:translateY(-1px)}
-.btn.p{background:var(--b);color:#fff;box-shadow:0 8px 20px -8px var(--b)}.btn.o{color:var(--b);background:transparent}
-.btn.wa{background:var(--wa);border-color:var(--wa);color:#fff;box-shadow:0 10px 24px -10px var(--wad)}.btn.wa:hover{background:var(--wad);border-color:var(--wad)}
-.btn svg{width:19px;height:19px;flex:none}.btn.s{padding:9px 14px;font-size:13.5px;border-radius:10px}.btn.s svg{width:16px;height:16px}
-h1,h2,h3{font-family:var(--fj);line-height:1.12;letter-spacing:-.02em;color:var(--ink);margin:0;overflow-wrap:break-word}
-.grid>*,.hero .g>*{min-width:0}.hero .g{grid-template-columns:minmax(0,1fr)}body{overflow-x:hidden}
-.merek{min-width:0}.merek b{font-weight:inherit;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-@media(max-width:560px){.nav .btn .tx{display:none}.nav .btn{padding:9px}.merek{font-size:16px}.vis{padding:20px}}
-h1{font-size:clamp(34px,5vw,60px)}h2{font-size:clamp(26px,3.2vw,40px)}h3{font-size:18.5px}
-.kick{display:flex;flex-wrap:wrap;align-items:center;gap:8px;line-height:1.5;font-size:12.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--b);margin-bottom:12px}
-.kick::before{content:"";width:22px;height:3px;border-radius:3px;background:var(--a)}
-.lead{font-size:17.5px;color:var(--mut);max-width:60ch}
-section{padding:68px 0;position:relative}.alt{background:var(--bg)}
-.kepala{margin-bottom:34px;max-width:720px}
-.foto{position:relative;overflow:hidden;border-radius:16px;display:flex;align-items:flex-end;padding:14px;min-height:210px;color:#fff;font-size:12.5px;
-font-weight:700;background:var(--b)}
-.foto::before{content:"";position:absolute;left:50%;top:44%;width:40px;height:40px;margin:-20px 0 0 -20px;opacity:.55;background:#fff;z-index:1;
--webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6'%3E%3Cpath d='M4 7h3l2-2.5h6L17 7h3a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1z'/%3E%3Ccircle cx='12' cy='13' r='4'/%3E%3C/svg%3E") center/contain no-repeat;
-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6'%3E%3Cpath d='M4 7h3l2-2.5h6L17 7h3a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1z'/%3E%3Ccircle cx='12' cy='13' r='4'/%3E%3C/svg%3E") center/contain no-repeat}
-.foto>span{position:relative;z-index:2;background:rgba(0,0,0,.28);backdrop-filter:blur(6px);padding:5px 10px;border-radius:999px}
-.hero{padding:72px 0 80px;overflow:hidden}.hero .g{display:grid;gap:40px;align-items:center;position:relative;z-index:1}
-.hero.gelap{color:#fff;background-color:var(--b)}
-.hero.gelap h1{color:#fff}.hero.gelap .lead{color:rgba(255,255,255,.86)}.hero.gelap .kick{color:#fff}
-.hero.gelap .kick::before{background:var(--a)}
-.hero.gelap .btn.o{color:#fff;border-color:rgba(255,255,255,.55)}
-.hero.terang{background-color:var(--bg)}
-.aksi{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.bukti{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.bukti span{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;
-padding:8px 13px;border-radius:999px;background:color-mix(in srgb,currentColor 9%,transparent);border:1px solid color-mix(in srgb,currentColor 16%,transparent)}
-.bukti b{color:#F59E0B}
-.vis{min-height:auto;display:block;padding:26px;color:var(--ink);background:#fff;border-radius:22px;box-shadow:0 30px 60px -20px rgba(2,6,23,.45)}
-.vis::before,.vis::after{display:none}.hero.terang .vis{box-shadow:var(--bayang),0 30px 60px -30px var(--b)}
-.vis .atas{display:flex;align-items:center;gap:14px;padding-bottom:18px;border-bottom:1px solid var(--line)}
-.vis .mono{width:58px;height:58px;border-radius:16px;display:grid;place-items:center;color:#fff;font:800 22px var(--fj);
-background:var(--b)}.vis .nm{font:800 18px var(--fj)}.vis .sb{font-size:13px;color:var(--mut);font-weight:600}
-.vis ul{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}.vis li{display:flex;gap:12px;align-items:center;font-size:15px;font-weight:600;
-padding:12px 14px;border-radius:12px;background:var(--bg)}.vis li i{width:26px;height:26px;border-radius:8px;flex:none;display:grid;place-items:center;
-font-style:normal;font-size:13px;color:#fff;background:var(--b)}
-.vis .bawah{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:18px;font-size:13.5px;color:var(--mut);font-weight:600}
-.vis .bawah b{color:#F59E0B;font-size:15px}
-.grid{display:grid;gap:18px}.kartu{background:var(--sf);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:var(--bayang);
-transition:transform .2s,box-shadow .2s;position:relative;overflow:hidden}.kartu:hover{transform:translateY(-3px)}
-.kartu::after{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:var(--b)}
-.kartu p{margin:8px 0 0;color:var(--mut);font-size:14.5px}
-.no{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font:800 15px var(--fj);color:var(--b);margin-bottom:14px;
-background:color-mix(in srgb,var(--b) 12%,#fff)}
-.kat{display:flex;flex-direction:column;gap:10px}.kat .foto{min-height:150px}
-.filter{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}.filter button{font:inherit;font-size:13.5px;font-weight:600;border:1px solid var(--line);
-background:#fff;color:var(--mut);padding:8px 15px;border-radius:999px;cursor:pointer}.filter button.on{background:var(--b);border-color:var(--b);color:#fff}
-.item{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--bayang)}
-.item .foto{border-radius:0;min-height:170px}.item .isi{padding:16px;display:flex;flex-direction:column;gap:7px;flex:1}
-.item p{margin:0;color:var(--mut);font-size:14px;flex:1}.tag{font-size:11.5px;font-weight:800;color:var(--b);text-transform:uppercase;letter-spacing:.08em}
-.harga{font-size:13px;color:#64748B;font-weight:600}.ket-umum{font-size:11.5px;color:#94A3B8}
-.langkah{counter-reset:l}.langkah .kartu::before{counter-increment:l;content:"0" counter(l);font-family:var(--fj);font-weight:800;font-size:28px;
-color:color-mix(in srgb,var(--b) 30%,#fff);display:block;margin-bottom:6px}
-.cek{list-style:none;padding:0;margin:0;display:grid;gap:12px}.cek li{padding-left:34px;position:relative}
-.cek li::before{content:"";position:absolute;left:0;top:2px;width:22px;height:22px;border-radius:7px;background:color-mix(in srgb,var(--b) 14%,#fff)}
-.cek li::after{content:"";position:absolute;left:7px;top:8px;width:8px;height:4px;border-left:2px solid var(--b);border-bottom:2px solid var(--b);transform:rotate(-45deg)}
-.paket{display:flex;flex-direction:column}.paket .btn{margin-top:auto}
-details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:10px}summary{font-weight:700;cursor:pointer}
-.peta{border:0;width:100%;height:340px;border-radius:16px;background:var(--bg)}
-.cta{color:#fff;border-radius:24px;padding:52px 28px;text-align:center;position:relative;overflow:hidden;
-background:var(--b)}
-.cta h2{color:#fff}.cta p{color:rgba(255,255,255,.82);margin:12px auto 26px;max-width:56ch}
-.rating{font-family:var(--fj);font-size:52px;font-weight:800;color:var(--ink)}.bintang{color:#F59E0B;font-size:22px;letter-spacing:3px}
-footer{border-top:1px solid var(--line);padding:32px 0 104px;color:#64748B;font-size:13.5px}footer a{color:var(--b);text-decoration:underline}
-.wa-apung{position:fixed;right:18px;bottom:18px;z-index:50;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:var(--wa);
-box-shadow:0 12px 28px -8px rgba(18,140,74,.7)}.wa-apung svg{width:30px;height:30px}
-@media(min-width:720px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(2,1fr)}.g4{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:1000px){.menu{display:flex}.hero .g{grid-template-columns:1.15fr .85fr}.hero{padding:96px 0 104px}
-.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}section{padding:92px 0}footer{padding-bottom:40px}}
-.hero.gelap .btn.p,.cta .btn.p{background:#fff;color:var(--bd);border-color:#fff;box-shadow:0 10px 24px -12px rgba(0,0,0,.5)}
-.wa-apung{color:#fff}.bukti span{white-space:nowrap}
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beranda — HOSHI Production Sablon &amp; Konveksi | Contoh tampilan oleh PixelWebID</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0A0A0C">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "HOSHI Production Sablon & Konveksi", "address": {"@type": "PostalAddress", "addressLocality": "Jakarta Timur", "addressCountry": "ID"}, "description": "Custom clothing, sablon kaos & konveksi untuk brand, company, community, organization & event di Jakarta Timur."}</script>
+<style>
+:root {
+  --bg: #0A0A0C;
+  --bg-elev: #121216;
+  --bg-card: #17171C;
+  --line: rgba(255, 255, 255, 0.09);
+  --line-strong: rgba(255, 255, 255, 0.18);
+  --ink: #F5F5F0;
+  --muted: #A1A1AA;
+  --red: #E11D2A;
+  --red-hover: #F43F5E;
+  --yellow: #FACC15;
+  --green: #22C55E;
+  --cyan: #06B6D4;
+  --blue: #3B82F6;
+  --wa: #25D366;
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-script: 'Caveat', cursive;
+  --font-body: 'Inter', system-ui, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+.wrap { width: min(1220px, 92%); margin: 0 auto; }
 
-.gaya-editorial .btn{border-radius:0;padding:15px 26px;font-weight:600;letter-spacing:.02em}
-.gaya-editorial .btn.o{border:0;padding-left:2px;padding-right:2px;border-bottom:1.5px solid currentColor;border-radius:0}
-.gaya-editorial .kartu{border:0;border-top:1.5px solid var(--ink);border-radius:0;box-shadow:none;background:transparent;padding:22px 2px 0}
-.gaya-editorial .kartu::after{display:none}.gaya-editorial .kartu:hover{transform:none}
-.gaya-editorial .no{background:transparent;width:auto;height:auto;margin-bottom:8px;font-size:13px;letter-spacing:.12em}
-.gaya-editorial .item,.gaya-editorial .foto,.gaya-editorial .cta,.gaya-editorial details,.gaya-editorial .peta{border-radius:0}
-.gaya-editorial .item{box-shadow:none}
-.gaya-editorial .kick{text-transform:none;letter-spacing:0;font-style:italic;font-weight:600;font-size:16px;font-family:var(--fj)}
-.gaya-editorial .kick::before{width:34px;height:1px}
-.gaya-editorial h1,.gaya-editorial h2{font-weight:600;letter-spacing:-.03em}
-.gaya-editorial .bukti{gap:0}.gaya-editorial .bukti span{background:none;border:0;border-radius:0;padding:4px 14px 4px 0}
-.gaya-editorial .bukti span+span{padding-left:14px;border-left:1px solid color-mix(in srgb,currentColor 35%,transparent)}
+/* Mockup notice bar */
+.mockup-bar {
+  background: #18181B;
+  border-bottom: 1px solid var(--line);
+  color: #D4D4D8;
+  font-size: 12px;
+  text-align: center;
+  padding: 7px 14px;
+  letter-spacing: 0.02em;
+}
+.mockup-bar strong { color: var(--yellow); font-weight: 600; }
 
-.hero-tengah .hero.banner .g,.hero-tengah .hero:not(.banner) .g{grid-template-columns:minmax(0,760px)!important;justify-content:center;text-align:center}
-.hero-tengah .hero .g>div:first-child{display:flex;flex-direction:column;align-items:center}
-.hero-tengah .hero .aksi,.hero-tengah .hero .bukti{justify-content:center}.hero-tengah .hero .lead{margin-left:auto;margin-right:auto}
-.hero-tengah .hero .vis{display:none}
-.hero-tengah .hero.banner::before{background:rgba(8,8,10,.62)}
-.foto.ada{background-size:cover;background-position:center;border:0}.foto.ada::before,.foto.ada::after{display:none}.foto .kredit{position:absolute;right:8px;bottom:8px;font-size:10.5px;font-weight:500;color:#fff;background:rgba(0,0,0,.55);padding:2px 7px;border-radius:4px}.hero.banner{background-size:cover;background-position:center}.hero.banner.besar{display:flex;align-items:center;min-height:clamp(540px,80vh,740px)}.hero.banner>.w{width:100%}.hero.banner .g{grid-template-columns:minmax(0,640px)}.hero.banner h1{text-shadow:0 2px 18px rgba(0,0,0,.35)}.hero.banner::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,16,24,.72),rgba(10,16,24,.40) 55%,rgba(10,16,24,.10))}.hero.banner>.w{position:relative;z-index:1}.hero.banner>.kredit{position:absolute;right:10px;bottom:10px;z-index:2;font-size:10.5px;font-weight:500;color:#fff;background:rgba(0,0,0,.55);padding:2px 7px;border-radius:4px}@media(max-width:999px){.hero.banner::before{background:rgba(8,8,10,.64)}}</style></head><body class="gaya-editorial hero-tengah">
-<div class="lencana">Contoh tampilan (mockup) Website Katalog Produk — belum situs resmi HOSHI Production Sablon &amp; Konveksi · foto = ilustrasi AI, diganti foto asli usaha saat website dibuat</div>
-<header><div class="w nav"><a class="merek" href="index.html"><img src="logo.jpg" alt="Logo HOSHI Production Sablon &amp; Konveksi" style="height:36px;width:auto;border-radius:6px;object-fit:contain;display:block"><b>HOSHI Production Sablon &amp; Konveksi</b></a><nav class="menu"><a href="index.html" class=on>Beranda</a><a href="katalog.html">Katalog Produk</a><a href="tentang.html">Tentang HOSHI</a><a href="kontak.html">Cara Pesan</a></nav>
-<a class="btn wa s" href="https://wa.me/6285148367541?text=Halo%2C%20saya%20lihat%20contoh%20website%20HOSHI%20Production%20Sablon%20%26%20Konveksi%20di%20preview.%20Mau%20tanya%20sekilas%20soal%20pembuatannya."><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.9 9.9 5.1 16 5.1S27 9.9 27 15.8 22.1 26.4 16 26.4zm6-7.9c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1.1-1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg><span class="tx">Tanya Admin</span></a></div></header>
-<section class="hero gelap banner besar" style=";background-image:url(foto_ai_2.jpg)" role="img" aria-label="Foto HOSHI Production Sablon &amp; Konveksi"><span class="kredit">Ilustrasi AI</span><div class="w"><div class="g"><div><span class="kick">Konveksi &amp; Sablon Kaos Korporat</span><h1>Sablon Kaos &amp; Konveksi Korporat Jakarta Timur</h1><p class="lead">HOSHI Production mengerjakan sablon kaos dan konveksi untuk pesanan korporat di Jakarta Timur. Lihat dulu contoh hasil dan jenis bahan sebelum mengunci jumlah pesanan.</p><div class="aksi"><a class="btn wa" href="https://wa.me/6285148367541?text=Halo%2C%20saya%20lihat%20contoh%20website%20HOSHI%20Production%20Sablon%20%26%20Konveksi.%20Mau%20tanya%20paket%20katalog%20produk%20yang%20cocok%20untuk%20usaha%20saya."><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.9 9.9 5.1 16 5.1S27 9.9 27 15.8 22.1 26.4 16 26.4zm6-7.9c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1.1-1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>Minta Contoh Sablon</a><a class="btn o" href="katalog.html">Lihat Contoh Sablon</a></div><div class="bukti"><span>Jakarta Timur</span><span>Sablon kaos &amp; konveksi</span><span>124 ulasan bintang 5</span></div></div></div></div></section><section class="alt"><div class="w"><div class="kepala"><span class="kick">Kategori</span><h2>Pilih Jenis Pakaian Korporat</h2></div><div class="grid g4"><a class="kat" href="katalog.html#kaos-korporat"><div class="foto ada" style="background-image:url(foto_ai_1.jpg)" role="img" aria-label="Foto HOSHI Production Sablon &amp; Konveksi"><span class="kredit">Ilustrasi AI</span></div><h3>Kaos Korporat</h3><span class="ket-umum">Kaos bersablon untuk nama perusahaan, event, dan tim kerja.</span></a><a class="kat" href="katalog.html#polo-kemeja"><div class="foto ada" style="background-image:url(foto_ai_3.jpg)" role="img" aria-label="Foto HOSHI Production Sablon &amp; Konveksi"><span class="kredit">Ilustrasi AI</span></div><h3>Polo &amp; Kemeja</h3><span class="ket-umum">Polo shirt dan kemeja bersablon logo untuk seragam kantor.</span></a><a class="kat" href="katalog.html#jaket"><div class="foto ada" style="background-image:url(foto_ai_1.jpg)" role="img" aria-label="Foto HOSHI Production Sablon &amp; Konveksi"><span class="kredit">Ilustrasi AI</span></div><h3>Jaket</h3><span class="ket-umum">Jaket dengan logo sablon untuk tim atau kegiatan luar.</span></a><a class="kat" href="katalog.html#seragam-komunitas"><div class="foto ada" style="background-image:url(foto_ai_3.jpg)" role="img" aria-label="Foto HOSHI Production Sablon &amp; Konveksi"><span class="kredit">Ilustrasi AI</span></div><h3>Seragam Komunitas</h3><span class="ket-umum">Kaos dan pakaian seragam untuk komunitas atau acara.</span></a><a class="kat" href="katalog.html#pilihan-bahan"><div class="foto ada" style="background-image:url(foto_ai_1.jpg)" role="img" aria-label="Foto HOSHI Production Sablon &amp; Konveksi"><span class="kredit">Ilustrasi AI</span></div><h3>Pilihan Bahan</h3><span class="ket-umum">Jenis bahan yang tersedia ditanyakan langsung ke admin.</span></a></div></div></section><section><div class="w"><div class="kepala"><span class="kick">Unggulan</span><h2>Contoh Hasil &amp; Bahan Dipakai</h2></div><div class="grid g4"><div class="item"><div class="foto ada" style="background-image:url(foto_ai_3.jpg)" role="img" aria-label="Foto HOSHI Production Sablon &amp; Konveksi"><span class="kredit">Ilustrasi AI</span></div><div class="isi"><span class="tag">Kaos Korporat</span><h3>Kaos sablon logo korporat</h3><p>Kaos dengan logo perusahaan disablon di bagian yang disepakati.</p></div></div><div class="item"><div class="foto ada" style="background-image:url(foto_ai_1.jpg)" role="img" aria-label="Foto HOSHI Production Sablon &amp; Konveksi"><span class="kredit">Ilustrasi AI</span></div><div class="isi"><span class="tag">Kaos Korporat</span><h3>Kaos acara kantor</h3><p>Kaos bersablon untuk seminar, gathering, atau acara perusahaan.</p></div></div><div class="item"><div class="foto ada" style="background-image:url(foto_ai_3.jpg)" role="img" aria-label="Foto HOSHI Production Sablon &amp; Konveksi"><span class="kredit">Ilustrasi AI</span></div><div class="isi"><span class="tag">Polo &amp; Kemeja</span><h3>Polo shirt sablon logo</h3><p>Polo shirt dengan logo sablon untuk seragam harian tim.</p></div></div><div class="item"><div class="foto ada" style="background-image:url(foto_ai_1.jpg)" role="img" aria-label="Foto HOSHI Production Sablon &amp; Konveksi"><span class="kredit">Ilustrasi AI</span></div><div class="isi"><span class="tag">Polo &amp; Kemeja</span><h3>Kemeja seragam sablon</h3><p>Kemeja dengan logo sablon untuk petugas atau tim kantor.</p></div></div></div><div class="aksi"><a class="btn p" href="katalog.html">Buka katalog lengkap</a></div></div></section><section class="alt"><div class="w"><div class="kepala"><span class="kick">Galeri</span><h2>Lihat langsung</h2><p class=lead>Foto asli dipasang saat website dibuat.</p></div><div class="grid g4"><div class="foto ada" style="background-image:url(foto_ai_1.jpg)" role="img" aria-label="Foto HOSHI Production Sablon &amp; Konveksi"><span class="kredit">Ilustrasi AI</span></div><div class="foto ada" style="background-image:url(foto_ai_3.jpg)" role="img" aria-label="Foto HOSHI Production Sablon &amp; Konveksi"><span class="kredit">Ilustrasi AI</span></div><div class="foto ada" style="background-image:url(foto_ai_3.jpg)" role="img" aria-label="Foto HOSHI Production Sablon &amp; Konveksi"><span class="kredit">Ilustrasi AI</span></div><div class="foto ada" style="background-image:url(foto_ai_1.jpg)" role="img" aria-label="Foto HOSHI Production Sablon &amp; Konveksi"><span class="kredit">Ilustrasi AI</span></div><div class="foto ada" style="background-image:url(foto_ai_3.jpg)" role="img" aria-label="Foto HOSHI Production Sablon &amp; Konveksi"><span class="kredit">Ilustrasi AI</span></div><div class="foto ada" style="background-image:url(foto_ai_1.jpg)" role="img" aria-label="Foto HOSHI Production Sablon &amp; Konveksi"><span class="kredit">Ilustrasi AI</span></div></div></div></section><section><div class="w"><div class="kepala"><span class="kick">Tim</span><h2>Tim Sablon &amp; Penjahit</h2></div><div class="grid g4"><div class="kartu"><div class="foto" style="min-height:180px;margin-bottom:14px"><span>Foto Admin pesanan</span></div><h3>Admin pesanan</h3><p>Profil diisi pemilik.</p></div><div class="kartu"><div class="foto" style="min-height:180px;margin-bottom:14px"><span>Foto Operator sablon</span></div><h3>Operator sablon</h3><p>Profil diisi pemilik.</p></div><div class="kartu"><div class="foto" style="min-height:180px;margin-bottom:14px"><span>Foto Penjahit konveksi</span></div><h3>Penjahit konveksi</h3><p>Profil diisi pemilik.</p></div><div class="kartu"><div class="foto" style="min-height:180px;margin-bottom:14px"><span>Foto Pengecekan &amp; finishing</span></div><h3>Pengecekan &amp; finishing</h3><p>Profil diisi pemilik.</p></div></div></div></section><section class="alt"><div class="w"><div class="kepala"><span class="kick">Kenapa kami</span><h2>Alasan Cek Dulu ke HOSHI</h2></div><ul class="cek"><li>Contoh hasil sablon bisa diminta sebelum memesan</li><li>Jenis bahan bisa ditanyakan langsung ke admin</li><li>Mengerjakan pesanan korporat dari Jakarta Timur</li><li>124 ulasan bintang 5 di Google</li></ul></div></section><section class="alt"><div class="w"><div class="kepala"><span class="kick">Alur</span><h2>Alur Pesan dari Desain ke Jahit</h2></div><div class="grid g4 langkah"><div class="kartu"><h3>Kirim Kebutuhan</h3><p>Sebutkan jenis pakaian, perkiraan jumlah, dan bahan yang diinginkan lewat WhatsApp.</p></div><div class="kartu"><h3>Cek Contoh &amp; Bahan</h3><p>Admin mengirimkan contoh hasil sablon dan pilihan bahan yang bisa dipakai.</p></div><div class="kartu"><h3>Kirim File Desain</h3><p>Pemesan mengirim logo atau desain untuk dicek posisi sablonnya.</p></div><div class="kartu"><h3>Konfirmasi Detail</h3><p>Jumlah, bahan, dan waktu pengerjaan dikonfirmasi langsung oleh admin.</p></div><div class="kartu"><h3>Produksi Dikerjakan</h3><p>Pesanan masuk produksi setelah semua detail disepakati dengan admin.</p></div></div></div></section><section><div class="w"><div class="cta"><h2>Cek contoh sablon dulu, baru pesan</h2><p>Kirim model yang diincar, admin cek ukuran dan warnanya.</p><a class="btn wa" href="https://wa.me/6285148367541?text=Halo%2C%20saya%20lihat%20contoh%20website%20HOSHI%20Production%20Sablon%20%26%20Konveksi.%20Saya%20tertarik%20dibuatkan%20katalog%20produk%20seperti%20ini%20%E2%80%94%20boleh%20dikirim%20rincian%20biaya%20dan%20cara%20mulainya%3F"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.9 9.9 5.1 16 5.1S27 9.9 27 15.8 22.1 26.4 16 26.4zm6-7.9c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1.1-1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>Minta Contoh Sablon</a></div></div></section>
-<div class="w"><footer>&copy; <span id="yr">2026</span> HOSHI Production Sablon &amp; Konveksi — halaman ini <b>contoh tampilan (mockup)</b> buatan <a href="https://pixelweb.id/" target="_blank" rel="noopener">PixelWebID</a>,
-belum dipesan/dibayar. Isi disusun dari riset publik; produk bertanda "contoh kategori" & semua foto diganti aset asli saat website dibuat.</footer></div>
-<script>document.getElementById('yr').textContent=new Date().getFullYear()</script>
-<a class="wa-apung" href="https://wa.me/6285148367541?text=Halo%2C%20saya%20lihat%20contoh%20website%20HOSHI%20Production%20Sablon%20%26%20Konveksi.%20Mau%20tanya%20dulu%2C%20belum%20buru-buru." aria-label="Chat WhatsApp"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.9 9.9 5.1 16 5.1S27 9.9 27 15.8 22.1 26.4 16 26.4zm6-7.9c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1.1-1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a><script>document.querySelectorAll('.filter button').forEach(function(b){b.onclick=function(){
-document.querySelectorAll('.filter button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
-var k=b.dataset.k;document.querySelectorAll('#daftar .item').forEach(function(i){i.style.display=(k==='semua'||i.dataset.k===k)?'':'none'})}})</script></body></html>
+/* Filmstrip spectrum brand divider (diambil langsung dari logo HOSHI!) */
+.filmstrip {
+  height: 6px;
+  width: 100%;
+  background: linear-gradient(90deg, var(--red) 0 20%, var(--yellow) 20% 40%, var(--green) 40% 60%, var(--cyan) 60% 80%, var(--blue) 80% 100%);
+}
+.filmstrip-thin {
+  height: 3px;
+  width: 88px;
+  border-radius: 99px;
+  background: linear-gradient(90deg, var(--red), var(--yellow), var(--green), var(--cyan), var(--blue));
+}
+
+/* Header / Navbar */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(10, 10, 12, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--line);
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 12px 0;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+.brand img {
+  height: 46px;
+  width: 46px;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 1px solid var(--line-strong);
+  background: #000;
+  flex-shrink: 0;
+}
+.brand-txt { line-height: 1.15; }
+.brand-name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: -0.02em;
+  display: block;
+}
+.brand-sub {
+  font-size: 11px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #D4D4D8;
+}
+.menu a { position: relative; padding: 6px 0; transition: color 0.2s; }
+.menu a:hover, .menu a.on { color: #FFF; }
+.menu a.on::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 2px;
+  background: var(--red);
+  border-radius: 2px;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 14.5px;
+  padding: 13px 22px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: transform 0.18s, background 0.18s, border-color 0.18s, box-shadow 0.18s;
+  white-space: nowrap;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn-red {
+  background: var(--red);
+  color: #FFF;
+  box-shadow: 0 10px 28px rgba(225, 29, 42, 0.28);
+}
+.btn-red:hover { background: var(--red-hover); }
+.btn-wa {
+  background: var(--wa);
+  color: #052e16;
+  font-weight: 700;
+  box-shadow: 0 10px 26px rgba(37, 211, 102, 0.22);
+}
+.btn-wa:hover { background: #34eb78; }
+.btn-ghost {
+  background: rgba(255, 255, 255, 0.06);
+  color: #FFF;
+  border-color: var(--line-strong);
+}
+.btn-ghost:hover { background: rgba(255, 255, 255, 0.12); }
+.btn-sm { padding: 10px 16px; font-size: 13.5px; }
+
+/* Hero */
+.hero {
+  position: relative;
+  min-height: clamp(540px, 78vh, 720px);
+  display: flex;
+  align-items: center;
+  background: #0A0A0C url('foto_ai_2.jpg') center/cover no-repeat;
+  overflow: hidden;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(95deg, rgba(10, 10, 12, 0.94) 0%, rgba(10, 10, 12, 0.80) 48%, rgba(10, 10, 12, 0.34) 100%),
+    linear-gradient(180deg, rgba(10, 10, 12, 0.35) 0%, transparent 45%, rgba(10, 10, 12, 0.96) 100%);
+}
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  padding: 68px 0 64px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
+  gap: 44px;
+  align-items: end;
+}
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 14px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid var(--line-strong);
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #E4E4E7;
+  margin-bottom: 18px;
+}
+.kicker-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--red); }
+.hero-script {
+  font-family: var(--font-script);
+  font-size: clamp(32px, 4vw, 44px);
+  color: var(--yellow);
+  line-height: 1;
+  margin-bottom: 4px;
+  display: block;
+}
+.hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(38px, 5.4vw, 66px);
+  font-weight: 700;
+  line-height: 1.03;
+  letter-spacing: -0.035em;
+  margin-bottom: 18px;
+}
+.hero h1 span { color: var(--red); }
+.hero-lead {
+  font-size: clamp(15.5px, 1.35vw, 18px);
+  color: #D4D4D8;
+  max-width: 58ch;
+  margin-bottom: 28px;
+}
+.hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 30px; }
+.trust-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  font-size: 13.5px;
+  color: #D4D4D8;
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+}
+.trust-row span { display: inline-flex; align-items: center; gap: 8px; }
+.hero-card {
+  background: rgba(18, 18, 22, 0.84);
+  backdrop-filter: blur(14px);
+  border: 1px solid var(--line-strong);
+  border-radius: 18px;
+  padding: 20px;
+}
+.hero-card img {
+  width: 100%;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 14px;
+  border: 1px solid var(--line);
+}
+.hero-card-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--yellow);
+  font-weight: 700;
+}
+.hero-card-title {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+  margin: 4px 0 6px;
+}
+.hero-card-desc { font-size: 12.5px; color: var(--muted); }
+
+/* Marquee / Segment Strip */
+.seg-strip {
+  background: var(--bg-elev);
+  border-bottom: 1px solid var(--line);
+  padding: 18px 0;
+}
+.seg-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #A1A1AA;
+}
+.seg-row .sep { color: var(--red); }
+
+/* Sections */
+section { padding: 78px 0; }
+.sec-alt { background: var(--bg-elev); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.sec-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+  margin-bottom: 36px;
+}
+.sec-tag {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--cyan);
+  font-weight: 700;
+  margin-bottom: 8px;
+  display: block;
+}
+.sec-head h2 {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 3.6vw, 42px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+.sec-head p { color: var(--muted); max-width: 52ch; font-size: 15px; }
+
+/* Filter Pills */
+.filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 26px; }
+.pill {
+  background: var(--bg-card);
+  color: #D4D4D8;
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  padding: 9px 18px;
+  font-family: var(--font-display);
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.18s;
+}
+.pill:hover { border-color: var(--line-strong); color: #FFF; }
+.pill.on { background: var(--red); border-color: var(--red); color: #FFF; }
+
+/* Product Grid */
+.grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, border-color 0.2s;
+}
+.card:hover { transform: translateY(-4px); border-color: var(--line-strong); }
+.card-media {
+  position: relative;
+  aspect-ratio: 4/3;
+  overflow: hidden;
+  background: #0F0F13;
+}
+.card-media img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
+.card:hover .card-media img { transform: scale(1.04); }
+.badge-cat {
+  position: absolute;
+  top: 12px; left: 12px;
+  background: rgba(10, 10, 12, 0.82);
+  backdrop-filter: blur(8px);
+  color: #F5F5F0;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 5px 11px;
+  border-radius: 99px;
+  border: 1px solid var(--line-strong);
+}
+.badge-src {
+  position: absolute;
+  right: 10px; bottom: 10px;
+  background: rgba(0, 0, 0, 0.62);
+  color: #E4E4E7;
+  font-size: 10.5px;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+.card-body { padding: 20px; display: flex; flex-direction: column; flex: 1; }
+.card-body h3 {
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.card-body p { font-size: 14px; color: var(--muted); margin-bottom: 16px; flex: 1; }
+.card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+.card-note { font-size: 12px; color: #71717A; }
+
+/* Color swatch brand kit showcase */
+.swatch-row { display: flex; gap: 8px; margin-top: 12px; }
+.swatch { width: 22px; height: 22px; border-radius: 50%; border: 2px solid rgba(255,255,255,0.2); }
+
+/* Process cards */
+.step {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 24px;
+  position: relative;
+}
+.step-num {
+  font-family: var(--font-display);
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--red);
+  margin-bottom: 12px;
+  opacity: 0.9;
+}
+.step h3 { font-family: var(--font-display); font-size: 18px; margin-bottom: 6px; }
+.step p { font-size: 14px; color: var(--muted); }
+
+/* Gallery bento */
+.bento {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 18px;
+}
+.bento-big { position: relative; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); min-height: 360px; }
+.bento-big img { width: 100%; height: 100%; object-fit: cover; }
+.bento-col { display: grid; grid-template-rows: 1fr 1fr; gap: 18px; }
+.bento-sm { position: relative; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); min-height: 170px; }
+.bento-sm img { width: 100%; height: 100%; object-fit: cover; }
+.bento-cap {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 20px;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+}
+.bento-cap strong { display: block; font-family: var(--font-display); font-size: 16px; }
+.bento-cap span { font-size: 12.5px; color: #D4D4D8; }
+
+/* CTA Banner */
+.cta-box {
+  position: relative;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid var(--line-strong);
+  background: linear-gradient(135deg, #111116 0%, #1C0B0E 55%, #0B1920 100%);
+  padding: 58px 48px;
+  text-align: center;
+}
+.cta-box::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 5px;
+  background: linear-gradient(90deg, var(--red), var(--yellow), var(--green), var(--cyan), var(--blue));
+}
+.cta-box h2 {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  margin: 12px 0 14px;
+}
+.cta-box p { color: #D4D4D8; max-width: 56ch; margin: 0 auto 28px; font-size: 16px; }
+
+/* FAQ */
+details {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px 22px;
+  margin-bottom: 12px;
+}
+summary {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+summary::after { content: "+"; color: var(--red); font-size: 22px; font-weight: 400; }
+details[open] summary::after { content: "−"; }
+details p { margin-top: 12px; color: var(--muted); font-size: 14.5px; }
+
+/* Info Card */
+.info-card {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 26px;
+}
+.info-card h3 { font-family: var(--font-display); font-size: 18px; margin-bottom: 10px; color: #FFF; }
+.info-card p, .info-card li { color: var(--muted); font-size: 14.5px; }
+.info-card ul { padding-left: 18px; display: grid; gap: 6px; margin-top: 8px; }
+
+/* Page Hero (subpages) */
+.sub-hero {
+  background: linear-gradient(180deg, #131318 0%, #0A0A0C 100%);
+  border-bottom: 1px solid var(--line);
+  padding: 58px 0 46px;
+}
+.sub-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(32px, 4.4vw, 52px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  margin-bottom: 12px;
+}
+.sub-hero p { color: var(--muted); max-width: 60ch; font-size: 16px; }
+
+/* Footer */
+footer {
+  border-top: 1px solid var(--line);
+  padding: 40px 0 88px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.foot-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+}
+footer a { color: #F5F5F0; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Floating WA */
+.wa-float {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 50;
+  background: var(--wa);
+  color: #052e16;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 12px 30px rgba(37, 211, 102, 0.35);
+  transition: transform 0.2s;
+}
+.wa-float:hover { transform: scale(1.08); }
+
+/* Responsive */
+@media (max-width: 960px) {
+  .hero-inner { grid-template-columns: 1fr; padding: 48px 0; }
+  .hero-card { max-width: 340px; }
+  .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bento { grid-template-columns: 1fr; }
+}
+@media (max-width: 680px) {
+  .menu { display: none; }
+  .grid-3, .grid-2, .grid-4 { grid-template-columns: 1fr; }
+  section { padding: 54px 0; }
+  .cta-box { padding: 40px 22px; }
+  .brand-name { font-size: 15.5px; }
+  .btn-nav-txt { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="mockup-bar"><strong>Contoh tampilan (mockup)</strong> Website Katalog Produk — belum situs resmi HOSHI Production · foto workshop masih ilustrasi, logo diambil dari referensi WA</div>
+<div class="filmstrip"></div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <img src="logo.jpg" alt="Logo HOSHI Production">
+      <div class="brand-txt">
+        <span class="brand-name">HOSHI Production</span>
+        <span class="brand-sub">Sablon &amp; Konveksi · Jaktim</span>
+      </div>
+    </a>
+    <nav class="menu"><a href="index.html" class="on">Beranda</a><a href="katalog.html" class="">Katalog</a><a href="tentang.html" class="">Tentang HOSHI</a><a href="kontak.html" class="">Cara Pesan</a></nav>
+    <a class="btn btn-wa btn-sm" href="https://wa.me/628568481320?text=Halo%20admin%20HOSHI%20Production%2C%20saya%20lihat%20contoh%20katalog%20websitenya%20dan%20mau%20tanya%20bahan%20serta%20estimasi%20sablon."><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.79 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11a16.5 16.5 0 0 1-1.65-.61c-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-3 0-1.42.75-2.12 1.02-2.41.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.24.59.83 2.02.9 2.17.07.14.12.31.02.5-.1.2-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1 1.72.81 2.01.96.29.15.49.22.56.34.07.12.07.7-.17 1.38z"/></svg><span class="btn-nav-txt">Tanya Admin</span></a>
+  </div>
+</header>
+
+<section class="hero" style="padding:0">
+  <div class="wrap hero-inner">
+    <div>
+      <div class="kicker"><span class="kicker-dot"></span>Custom Clothing Studio · Jakarta Timur</div>
+      <span class="hero-script">Your own creative design</span>
+      <h1>Sablon Kaos &amp; Konveksi <span>Siap Pakai Brand</span> &amp; Korporat</h1>
+      <p class="hero-lead">HOSHI Production memproduksi T-Shirt, Sweater, Hoodie, Zipper, Polo Shirt, dan Totebag custom untuk brand, perusahaan, komunitas, organisasi, serta event. Cek contoh hasil &amp; bahan dulu sebelum pesan banyak.</p>
+      <div class="hero-cta">
+        <a class="btn btn-red" href="katalog.html">Lihat Katalog Lengkap</a>
+        <a class="btn btn-ghost" href="https://wa.me/628568481320?text=Halo%20admin%20HOSHI%20Production%2C%20saya%20mau%20tanya%20contoh%20sablon%20dan%20pilihan%20bahan."><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.79 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11a16.5 16.5 0 0 1-1.65-.61c-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-3 0-1.42.75-2.12 1.02-2.41.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.24.59.83 2.02.9 2.17.07.14.12.31.02.5-.1.2-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1 1.72.81 2.01.96.29.15.49.22.56.34.07.12.07.7-.17 1.38z"/></svg> Minta Contoh Sablon</a>
+      </div>
+      <div class="trust-row">
+        <span><strong style="color:var(--yellow)">★ 5.0</strong> 124 ulasan Google</span>
+        <span><strong style="color:var(--cyan)">●</strong> Jakarta Timur</span>
+        <span><strong style="color:var(--green)">●</strong> Brand · Company · Community · Event</span>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <img src="logo.jpg" alt="Identitas Brand HOSHI Production">
+      <div class="hero-card-label">Brand Reference Aktif</div>
+      <div class="hero-card-title">HOSHI Production</div>
+      <div class="hero-card-desc">Palet website diturunkan langsung dari logo asli HOSHI: hitam studio, krim, merah kreatif, &amp; aksen filmstrip.</div>
+      <div class="swatch-row">
+        <span class="swatch" style="background:#0A0A0C" title="Hitam Studio"></span>
+        <span class="swatch" style="background:#E11D2A" title="Merah Kreatif"></span>
+        <span class="swatch" style="background:#FACC15" title="Kuning Filmstrip"></span>
+        <span class="swatch" style="background:#22C55E" title="Hijau Filmstrip"></span>
+        <span class="swatch" style="background:#06B6D4" title="Cyan Filmstrip"></span>
+      </div>
+    </aside>
+  </div>
+</section>
+<div class="seg-strip">
+  <div class="wrap seg-row">
+    <span>Brand Clothing</span><span class="sep">✦</span>
+    <span>Company &amp; Korporat</span><span class="sep">✦</span>
+    <span>Community</span><span class="sep">✦</span>
+    <span>Organization</span><span class="sep">✦</span>
+    <span>Event &amp; Seminar</span>
+  </div>
+</div>
+<section id="katalog">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="sec-tag">Katalog Produk</span>
+        <h2>Pilih jenis pakaian custom Anda</h2>
+      </div>
+      <p>Semua item bisa disesuaikan dengan logo, warna bahan, dan kebutuhan acara. Klik tombol di tiap kartu untuk langsung tanya admin.</p>
+    </div>
+    <div class="filters">
+      <button class="pill on" data-f="all">Semua (6)</button>
+      <button class="pill" data-f="tshirt">T-Shirt</button>
+      <button class="pill" data-f="polo">Polo &amp; Zipper</button>
+      <button class="pill" data-f="hoodie">Hoodie &amp; Sweater</button>
+      <button class="pill" data-f="totebag">Totebag</button>
+    </div>
+    <div class="grid-3"><article class="card" data-cat="tshirt">
+  <div class="card-media">
+    <img src="foto_ai_1.jpg" alt="T-Shirt Custom — HOSHI Production">
+    <span class="badge-cat">TSHIRT</span>
+    <span class="badge-src">Ilustrasi AI</span>
+  </div>
+  <div class="card-body">
+    <h3>T-Shirt Custom</h3>
+    <p>Kaos sablon untuk brand, komunitas, seminar, &amp; seragam acara. Bisa pilih warna kain &amp; teknik sablon.</p>
+    <div class="card-foot">
+      <span class="card-note">Custom desain &amp; bahan</span>
+      <a class="btn btn-red btn-sm" href="https://wa.me/628568481320?text=Halo%20admin%20HOSHI%20Production%2C%20saya%20mau%20tanya%20contoh%20hasil%20%26%20pilihan%20bahan%20untuk%20T-Shirt%20Custom.">Tanya Bahan</a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="polo">
+  <div class="card-media">
+    <img src="foto_ai_2.jpg" alt="Polo Shirt &amp; Kemeja — HOSHI Production">
+    <span class="badge-cat">POLO</span>
+    <span class="badge-src">Ilustrasi AI</span>
+  </div>
+  <div class="card-body">
+    <h3>Polo Shirt &amp; Kemeja</h3>
+    <p>Seragam kantor, tim lapangan, dan korporat dengan sablon logo rapi serta pilihan bahan adem.</p>
+    <div class="card-foot">
+      <span class="card-note">Custom desain &amp; bahan</span>
+      <a class="btn btn-red btn-sm" href="https://wa.me/628568481320?text=Halo%20admin%20HOSHI%20Production%2C%20saya%20mau%20tanya%20contoh%20hasil%20%26%20pilihan%20bahan%20untuk%20Polo%20Shirt%20%26%20Kemeja.">Tanya Bahan</a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="hoodie">
+  <div class="card-media">
+    <img src="foto_ai_2.jpg" alt="Hoodie &amp; Jumper — HOSHI Production">
+    <span class="badge-cat">HOODIE</span>
+    <span class="badge-src">Ilustrasi AI</span>
+  </div>
+  <div class="card-body">
+    <h3>Hoodie &amp; Jumper</h3>
+    <p>Hoodie custom untuk brand clothing, angkatan, komunitas, dan merchandise perusahaan.</p>
+    <div class="card-foot">
+      <span class="card-note">Custom desain &amp; bahan</span>
+      <a class="btn btn-red btn-sm" href="https://wa.me/628568481320?text=Halo%20admin%20HOSHI%20Production%2C%20saya%20mau%20tanya%20contoh%20hasil%20%26%20pilihan%20bahan%20untuk%20Hoodie%20%26%20Jumper.">Tanya Bahan</a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="hoodie">
+  <div class="card-media">
+    <img src="foto_ai_1.jpg" alt="Sweater Crewneck — HOSHI Production">
+    <span class="badge-cat">HOODIE</span>
+    <span class="badge-src">Ilustrasi AI</span>
+  </div>
+  <div class="card-body">
+    <h3>Sweater Crewneck</h3>
+    <p>Sweater polos maupun bersablon desain sendiri, nyaman dipakai kegiatan indoor &amp; outdoor.</p>
+    <div class="card-foot">
+      <span class="card-note">Custom desain &amp; bahan</span>
+      <a class="btn btn-red btn-sm" href="https://wa.me/628568481320?text=Halo%20admin%20HOSHI%20Production%2C%20saya%20mau%20tanya%20contoh%20hasil%20%26%20pilihan%20bahan%20untuk%20Sweater%20Crewneck.">Tanya Bahan</a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="polo">
+  <div class="card-media">
+    <img src="foto_ai_2.jpg" alt="Jaket &amp; Zipper — HOSHI Production">
+    <span class="badge-cat">POLO</span>
+    <span class="badge-src">Ilustrasi AI</span>
+  </div>
+  <div class="card-body">
+    <h3>Jaket &amp; Zipper</h3>
+    <p>Zipper hoodie dan jaket tim dengan penempatan logo depan/belakang sesuai desain pemesan.</p>
+    <div class="card-foot">
+      <span class="card-note">Custom desain &amp; bahan</span>
+      <a class="btn btn-red btn-sm" href="https://wa.me/628568481320?text=Halo%20admin%20HOSHI%20Production%2C%20saya%20mau%20tanya%20contoh%20hasil%20%26%20pilihan%20bahan%20untuk%20Jaket%20%26%20Zipper.">Tanya Bahan</a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="totebag">
+  <div class="card-media">
+    <img src="foto_ai_3.jpg" alt="Totebag Custom — HOSHI Production">
+    <span class="badge-cat">TOTEBAG</span>
+    <span class="badge-src">Ilustrasi AI</span>
+  </div>
+  <div class="card-body">
+    <h3>Totebag Custom</h3>
+    <p>Totebag sablon untuk seminar kit, merchandise event, dan kemasan brand yang bisa dipakai ulang.</p>
+    <div class="card-foot">
+      <span class="card-note">Custom desain &amp; bahan</span>
+      <a class="btn btn-red btn-sm" href="https://wa.me/628568481320?text=Halo%20admin%20HOSHI%20Production%2C%20saya%20mau%20tanya%20contoh%20hasil%20%26%20pilihan%20bahan%20untuk%20Totebag%20Custom.">Tanya Bahan</a>
+    </div>
+  </div>
+</article></div>
+  </div>
+</section>
+<section class="sec-alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="sec-tag" style="color:var(--yellow)">Visual Workshop</span>
+        <h2>Dari desain sampai sablon rapi</h2>
+      </div>
+      <p>Foto di bawah adalah ilustrasi placeholder bertema konveksi &amp; sablon — siap diganti foto asli produksi HOSHI saat website resmi tayang.</p>
+    </div>
+    <div class="bento">
+      <div class="bento-big">
+        <img src="foto_ai_2.jpg" alt="Display kaos & hoodie custom">
+        <div class="bento-cap"><strong>Studio &amp; Rak Display Apparel</strong><span>Kaos polos, polo, hoodie &amp; seragam siap proses sablon</span></div>
+      </div>
+      <div class="bento-col">
+        <div class="bento-sm">
+          <img src="foto_ai_1.jpg" alt="Pilihan warna bahan kaos katun">
+          <div class="bento-cap"><strong>Pilihan Warna Bahan</strong><span>Tanyakan warna &amp; gramasi kain yang tersedia</span></div>
+        </div>
+        <div class="bento-sm">
+          <img src="foto_ai_3.jpg" alt="Proses sablon manual & tinta tekstil">
+          <div class="bento-cap"><strong>Teknik Sablon &amp; Finishing</strong><span>Disesuaikan dengan karakter desain &amp; jumlah pesanan</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="sec-tag" style="color:var(--green)">Alur Pesan</span>
+        <h2>4 langkah mudah dari konsep ke produksi</h2>
+      </div>
+      <p>Alur dibuat ringkas agar tim brand maupun HR/panitia event tidak bolak-balik revisi di tengah produksi.</p>
+    </div>
+    <div class="grid-4">
+      <div class="step"><div class="step-num">01</div><h3>Kirim Desain</h3><p>Bagikan logo, referensi warna, dan perkiraan jumlah pcs lewat WhatsApp.</p></div>
+      <div class="step"><div class="step-num">02</div><h3>Pilih Model &amp; Bahan</h3><p>Admin konfirmasi pilihan kaos, polo, hoodie, zipper, atau totebag beserta jenis kain.</p></div>
+      <div class="step"><div class="step-num">03</div><h3>Konfirmasi Produksi</h3><p>Detail ukuran, penempatan sablon, serta estimasi waktu pengerjaan disepakati sebelum cetak.</p></div>
+      <div class="step"><div class="step-num">04</div><h3>Sablon &amp; Pengiriman</h3><p>Pesanan diproduksi sesuai spesifikasi dan dikemas rapi siap dibagikan ke tim Anda.</p></div>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="cta-box">
+      <div class="filmstrip-thin" style="margin:0 auto 16px"></div>
+      <span class="sec-tag" style="color:var(--yellow)">Your Own Creative Design</span>
+      <h2>Cek contoh hasil &amp; bahan dulu, baru kunci pesanan</h2>
+      <p>Kirim jenis pakaian, perkiraan jumlah, dan desain atau logo Anda. Admin HOSHI akan bantu cek pilihan kain serta alur pengerjaannya lewat WhatsApp.</p>
+      <a class="btn btn-wa" href="https://wa.me/628568481320?text=Halo%20admin%20HOSHI%20Production%2C%20saya%20mau%20kirim%20desain%20dan%20tanya%20pilihan%20bahan%20untuk%20pesanan%20custom."><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.79 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11a16.5 16.5 0 0 1-1.65-.61c-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-3 0-1.42.75-2.12 1.02-2.41.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.24.59.83 2.02.9 2.17.07.14.12.31.02.5-.1.2-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1 1.72.81 2.01.96.29.15.49.22.56.34.07.12.07.7-.17 1.38z"/></svg> Minta Contoh &amp; Tanya Bahan</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-row">
+    <div>
+      <strong style="color:#F5F5F0;font-family:var(--font-display)">HOSHI Production Sablon &amp; Konveksi</strong><br>
+      Jakarta Timur · Custom T-Shirt, Sweater, Hoodie, Zipper, Polo Shirt &amp; Totebag.
+    </div>
+    <div>
+      © 2026 HOSHI Production — halaman ini <strong>contoh tampilan (mockup)</strong> buatan <a href="https://pixelweb.id/" target="_blank" rel="noopener">PixelWebID</a>. Foto workshop akan diganti foto asli hasil produksi saat website resmi dibuat.
+    </div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/628568481320?text=Halo%20admin%20HOSHI%20Production%2C%20saya%20mau%20konsultasi%20sablon%20%26%20konveksi." aria-label="Chat WhatsApp"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.79 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11a16.5 16.5 0 0 1-1.65-.61c-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-3 0-1.42.75-2.12 1.02-2.41.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.24.59.83 2.02.9 2.17.07.14.12.31.02.5-.1.2-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1 1.72.81 2.01.96.29.15.49.22.56.34.07.12.07.7-.17 1.38z"/></svg></a>
+<script>
+document.querySelectorAll('.pill').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.pill').forEach(x => x.classList.remove('on'));
+    btn.classList.add('on');
+    const f = btn.dataset.f;
+    document.querySelectorAll('[data-cat]').forEach(el => {
+      el.style.display = (f === 'all' || el.dataset.cat === f) ? '' : 'none';
+    });
+  });
+});
+</script>
+</body>
+</html>
